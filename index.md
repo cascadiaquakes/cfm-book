@@ -8,6 +8,7 @@ CFM v1.0 is currently under review and not yet published.
 
 ## In this book
 
+- [CFM Model Viewer](model_viewer.md): about the viewer and who to contact
 - [User Guide](user_guide.md): how to use the CFM Viewer
 - [Inclusion Criteria](inclusion_criteria.md): which faults are included and why
 - [Model Data](model_data.md): where to download the model
