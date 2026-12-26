@@ -12,6 +12,7 @@ project:
 
   toc:
     - file: index.md
+    - file: model_viewer.md
     - file: user_guide.md
     - file: inclusion_criteria.md
     - file: model_data.md

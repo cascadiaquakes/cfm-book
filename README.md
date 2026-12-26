@@ -12,6 +12,7 @@ Documentation for the CRESCENT Community Fault Model (CFM) and its web viewer.
 
 ## Contents
 
+- **CFM Model Viewer**: about the viewer and its contacts
 - **User Guide**: how to use the 2D and 3D fault viewers
 - **Inclusion Criteria**: how faults are selected for the model
 - **Model Data**: downloads and citation for the fault model
